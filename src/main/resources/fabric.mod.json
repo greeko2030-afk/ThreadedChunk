@@ -1,1 +1,20 @@
-fabric.mod.json
+{
+  "schemaVersion": 1,
+  "id": "threadedchunks",
+  "version": "0.1.0",
+  "name": "Threaded Chunks",
+  "description": "Uses all CPU cores for chunk work and preloads chunks ahead of fast-moving players.",
+  "authors": ["GreekoASC"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "preLaunch": ["com.example.threadedchunks.ThreadedChunksPreLaunch"],
+    "main": ["com.example.threadedchunks.ThreadedChunksMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
